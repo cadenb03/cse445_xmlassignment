@@ -1,4 +1,4 @@
-<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<xs:schema targetNamespace="https://cadenb03.github.io/cse445_xmlassignment/" elementFormDefault="qualified" attributeFormDefault="unqualified">
 
     <xs:element name="NationalParks">
         <xs:complexType>
